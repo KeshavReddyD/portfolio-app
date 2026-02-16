@@ -22,15 +22,6 @@ export default function SkillsPage() {
     // Redirect to home page with anchor
     window.location.href = '/#skills';
   }, []);
-      } catch (err) {
-        console.log('Using sample skills');
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    fetchSkills();
-  }, []);
 
   if (loading) return <div className={styles.container}><p>Loading...</p></div>;
   if (error) return <div className={styles.container}><p>Error: {error}</p></div>;
