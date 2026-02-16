@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="40" height="40">
+  <!-- Batman Logo - Bat Symbol -->
+  <g fill="#000">
+    <!-- Left wing -->
+    <path d="M 20 50 Q 15 40 10 50 Q 8 60 15 70 L 30 60 Z"/>
+    <!-- Center body -->
+    <circle cx="28" cy="65" r="3"/>
+    <circle cx="50" cy="55" r="5"/>
+    <circle cx="72" cy="65" r="3"/>
+    <!-- Right wing -->
+    <path d="M 80 50 Q 85 40 90 50 Q 92 60 85 70 L 70 60 Z"/>
+    <!-- Head -->
+    <path d="M 45 35 Q 40 25 35 35 Q 30 45 35 50 L 50 45 L 65 50 Q 70 45 65 35 Q 60 25 55 35 Z" fill="#000"/>
+    <!-- Ears (pointy batman ears) -->
+    <path d="M 38 30 L 35 15 L 40 28 Z" fill="#000"/>
+    <path d="M 62 30 L 65 15 L 60 28 Z" fill="#000"/>
+  </g>
+</svg>

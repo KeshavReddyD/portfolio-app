@@ -1,0 +1,22 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #222;
+}
+
+.aboutContent {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+.aboutContent p {
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}

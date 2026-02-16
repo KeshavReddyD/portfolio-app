@@ -1,0 +1,504 @@
+﻿.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.hero {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2.5rem 2rem;
+  border-radius: 10px;
+  margin-bottom: 3rem;
+  scroll-margin-top: 100px;
+}
+
+.heroContent h1 {
+  color: white;
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.1;
+  font-weight: 800;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.heroName {
+  color: white;
+  font-size: 2.8rem;
+  font-weight: 900;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.heroContent > div:first-child p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2.8rem;
+}
+
+.heroWithImage {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  margin-bottom: 0;
+}
+
+.heroLeft {
+  flex: 1;
+}
+
+.heroContent p {
+  font-size: 1.2rem;
+  margin-bottom: 2.2rem;
+  opacity: 0.95;
+}
+
+.heroButtons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.primaryBtn, .secondaryBtn {
+  padding: 0.85rem 2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s;
+  display: inline-block;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+.primaryBtn {
+  background: white;
+  color: #667eea;
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+.secondaryBtn {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.secondaryBtn:hover {
+  background: white;
+  color: #667eea;
+}
+
+.imageContainer {
+  position: relative;
+  display: inline-block;
+  width: 340px;
+  height: 340px;
+}
+
+.imageContainer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 20px;
+  background: radial-gradient(circle at center, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0.1) 100%);
+  pointer-events: none;
+  box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.08);
+  z-index: 3;
+}
+
+.heroImage {
+  width: 340px;
+  height: 340px;
+  min-width: 340px;
+  border-radius: 20px;
+  object-fit: cover;
+  object-position: center;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+  border: 4px solid rgba(255, 255, 255, 0.4);
+  transition: all 0.4s ease;
+  display: block;
+  filter: brightness(1.05) contrast(1.1) saturate(1.15);
+}
+
+.heroImage:hover {
+  transform: scale(1.03);
+  box-shadow: 0 20px 65px rgba(0, 0, 0, 0.35);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+
+
+.about {
+  background: white;
+  padding: 3rem;
+  border-radius: 10px;
+  margin-bottom: 4rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  scroll-margin-top: 100px;
+}
+
+.aboutContent p {
+  color: #666;
+  font-size: 1.05rem;
+  margin-bottom: 1.5rem;
+}
+
+.aboutContent strong {
+  color: #667eea;
+}
+
+.aboutSocial {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.aboutSocial a {
+  text-decoration: none;
+  color: #667eea;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aboutSocial a i {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aboutSocial a:hover {
+  color: #764ba2;
+  transform: scale(1.2) rotate(5deg);
+}
+
+.contactLink {
+  color: #764ba2;
+}
+
+.contactLink:hover {
+  color: #667eea;
+  transform: scale(1.2) rotate(-5deg);
+}
+
+.skills {
+  background: white;
+  padding: 3rem;
+  border-radius: 10px;
+  margin-bottom: 4rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  scroll-margin-top: 100px;
+}
+
+.skills h2 {
+  color: #667eea;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.skillCategory {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.skillCategory h3 {
+  color: #667eea;
+  margin-bottom: 0.5rem;
+}
+
+.skillCategory p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.featured {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  scroll-margin-top: 100px;
+}
+
+.featured h2 {
+  color: #667eea;
+}
+
+.viewAllBtn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 2rem;
+  background: #667eea;
+  color: white;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.viewAllBtn:hover {
+  background: #764ba2;
+  transform: translateY(-2px);
+}
+
+.contact {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+  scroll-margin-top: 100px;
+}
+
+.contact h2 {
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.contact p {
+  color: #666;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+}
+
+.contactBtn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  background: #667eea;
+  color: white;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+
+.contactBtn:hover {
+  background: #764ba2;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .hero {
+    padding: 2rem 1rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+  }
+
+  .heroContent h1 {
+    font-size: 1.8rem;
+    margin-bottom: 0.8rem;
+    line-height: 1.2;
+    word-break: break-word;
+  }
+
+  .heroContent p {
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+  }
+
+  .heroWithImage {
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .heroName {
+    font-size: 1.8rem;
+    white-space: normal;
+  }
+
+  .heroImage {
+    width: 280px;
+    height: 280px;
+    min-width: 280px;
+  }
+
+  .heroButtons {
+    flex-direction: row;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .primaryBtn, .secondaryBtn {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+    width: auto;
+  }
+
+  .about, .featured {
+    padding: 1.5rem 1rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+  }
+
+  .aboutContent h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .aboutContent p {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+  }
+
+  .skills {
+    padding: 1.5rem 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .aboutHeader {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .profileImage {
+    width: 220px;
+    height: 220px;
+    min-width: 220px;
+  }
+
+  .aboutText {
+    width: 100%;
+  }
+
+  .skills h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .skillsGrid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .skillCategory {
+    padding: 1rem;
+  }
+
+  .featured h2 {
+    font-size: 1.5rem;
+  }
+
+  .viewAllBtn {
+    padding: 0.7rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0.75rem;
+  }
+
+  .hero {
+    padding: 1.5rem 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .heroContent h1 {
+    font-size: 1.4rem;
+    margin-bottom: 0.6rem;
+    line-height: 1.1;
+    word-break: break-word;
+  }
+
+  .heroName {
+    font-size: 1.4rem;
+    white-space: normal;
+  }
+
+  .heroContent p {
+    font-size: 0.8rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .heroWithImage {
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .heroImage {
+    width: 240px;
+    height: 240px;
+    min-width: 240px;
+  }
+
+  .heroButtons {
+    flex-direction: column;
+    gap: 0.8rem;
+    width: 100%;
+  }
+
+  .primaryBtn, .secondaryBtn {
+    padding: 0.75rem 1.2rem;
+    font-size: 0.85rem;
+    width: 100%;
+    text-align: center;
+  }
+
+  .about, .featured {
+    padding: 1rem 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .aboutContent h2, .featured h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .aboutContent p {
+    font-size: 0.8rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .skills {
+    padding: 1rem 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .skills h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  .skillCategory {
+    padding: 0.75rem;
+    font-size: 0.8rem;
+  }
+
+  .skillCategory p {
+    font-size: 0.75rem;
+  }
+}

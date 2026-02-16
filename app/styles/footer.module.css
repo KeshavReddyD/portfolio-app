@@ -1,0 +1,40 @@
+.footer {
+  background: #1a1a1a;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.footerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footerContent p {
+  margin: 0 0 1rem 0;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.socialLinks a {
+  color: #667eea;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.socialLinks a:hover {
+  color: #764ba2;
+  transform: scale(1.2) rotate(5deg);
+}

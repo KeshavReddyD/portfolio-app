@@ -1,0 +1,47 @@
+.banner {
+  background: #fff;
+  color: #555;
+  padding: 0.4rem 0;
+  overflow: hidden;
+  border-bottom: 1px solid #e5e5e5;
+  height: 35px;
+  display: flex;
+  align-items: center;
+}
+
+.scroll {
+  display: flex;
+  white-space: nowrap;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.scroll span {
+  display: inline-block;
+  padding: 0 0.5rem;
+  flex-shrink: 0;
+  animation: scroll 20s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@media (max-width: 768px) {
+  .banner {
+    padding: 0.3rem 0;
+    height: 32px;
+  }
+
+  .scroll span {
+    animation: scroll 16s linear infinite;
+    padding: 0 0.4rem;
+    font-size: 0.75rem;
+  }
+}
